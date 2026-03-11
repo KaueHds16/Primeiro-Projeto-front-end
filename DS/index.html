@@ -15,20 +15,42 @@
 
         <!-- DADOS PESSOAIS -->
        <form action="" method="get">
+        <fieldset>
         <label for="userName">Nome</label>
-         <input type="text" name="userName" required>
+          <input type="text" name="userName" required>
          
-         <label for="age">Idade</label>
-         <input type="number" name="age" min="12" max="100" required>
+          <label for="age">Idade</label>
+          <input type="number" name="age" min="12" max="100" required>
 
-         <label for="birthDate">Data de nascimento</label>
-         <input type="date">
+          <label for="birthDate">Data de nascimento</label>
+          <input type="date">
 
-         <label for="userEmail">Email</label>
-         <input type="email" name="userEmail" required>
-         <label for="userPhoneNumber">Telefone</label>
-         <input type="Tel" name="userPhoneNumber" pattern="[0~9]{11}" placeholder="123456789">
-         <input type="file" aceppt="image/*">
+        <label for="userEmail">Email</label>
+             <input type="email" name="userEmail" required>
+         
+            <label for="userPhoneNumber">Telefone</label>
+          <input type="Tel" name="userPhoneNumber" pattern="[0~9]{11}" placeholder="123456789">
+         
+            <input type="file" aceppt="image/*">
+         </fieldset>
+         
+                      <fieldset>
+               <legend>Perfil</legend>
+               
+               <input type="radio" name="userGender"
+                value="feminino">
+               <label for="userGender">Feminino</label>
+                 
+                  <input type="radio" name="userGender"
+                value="masculino">
+               <label for="userGender">Masculino</label>
+                 
+                    <input type="radio" name="userGender"
+                value="notInformed">
+               <label for="userGender">Prefiro não informar</label>
+               </fieldset>
+
+         
 
 
          <button type="submit">Enviar</button>
